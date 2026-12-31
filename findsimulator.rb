@@ -1,9 +1,9 @@
 class Findsimulator < Formula
   desc "Compute 'destination' for xcodebuild command line tool to build Xcode projects."
   homepage "https://github.com/a7ex/findsimulator"
-  version "0.4.0"
-  url "https://github.com/a7ex/findsimulator/archive/0.4.tar.gz"
-  sha256 "c83ef83933d6d9a0b147dab21179f145f3aecd39724a2ad365cc90ef943a31ae"
+  version "0.5.0"
+  url "https://github.com/a7ex/findsimulator/archive/0.5.0.tar.gz"
+  sha256 "96ed76b308e0e07bc8d9bf0e5455ddc7aa49e5063685d456486b941ba487c64d"
   license "MIT"
 
   depends_on xcode: ["10.0", :build]
